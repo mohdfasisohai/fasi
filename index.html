@@ -1,0 +1,33 @@
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        // 1. Initialize Scanner to read user input
+        Scanner scanner = new Scanner(System.in);
+
+        // 2. Read a String
+        System.out.print("Enter your name: ");
+        String name = scanner.nextLine();
+
+        // 3. Read an integer
+        System.out.print("Enter a positive number: ");
+        int limit = scanner.nextInt();
+
+        System.out.println("\nHello, " + name + "!");
+
+        // 4. Conditional check & Loop
+        if (limit > 0) {
+            System.out.println("Counting up to " + limit + ":");
+            for (int i = 1; i <= limit; i++) {
+                System.out.print(i + " ");
+            }
+            System.out.println(); // New line
+        } else {
+            System.out.println("Please enter a number greater than 0 next time.");
+        }
+
+        // 5. Close the scanner
+        scanner.close();
+    }
+}
+
