@@ -4,5 +4,5 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Sample Page</title>
   <link rel="stylesheet" href="style.css">
-  hi sehba how are yi
+  hi sehba how are you
 
